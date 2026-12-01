@@ -1,10 +1,41 @@
 /* Shared browser defaults. Load before style.css. */
-*, *::before, *::after { box-sizing: border-box; }
-body { margin: 0; }
-[hidden] { display: none !important; }
-a { color: inherit; text-decoration: none; }
-button, input, select, textarea { font: inherit; color: inherit; }
-button { border: 0; background: none; }
-button, select, summary { cursor: pointer; }
-input, select, textarea { max-width: 100%; }
-img { display: block; max-width: 100%; }
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+}
+[hidden] {
+    display: none !important;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+button,
+input,
+select,
+textarea {
+    font: inherit;
+    color: inherit;
+}
+button {
+    border: 0;
+    background: none;
+}
+button,
+select,
+summary {
+    cursor: pointer;
+}
+input,
+select,
+textarea {
+    max-width: 100%;
+}
+img {
+    display: block;
+    max-width: 100%;
+}
